@@ -1,7 +1,7 @@
 venv/
 __pycache__/
-*.pyc
-*.pth
-outputs/
 data/
-sample.tif
+outputs/
+*.tif
+*.png
+*.jpg
